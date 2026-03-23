@@ -1,0 +1,246 @@
+{
+  "patient_id": "PAT20250105",
+  "patient_name": "孙美玲",
+  "gender": "女",
+  "age": 71,
+  "identification": "440402195404231234",
+  "contact": "13000130019",
+  "emergency_contact": "陈强|13000130020",
+  "insurance_type": "职工医保",
+  "insurance_number": "ZZYY20250105",
+
+  "visit_info": {
+    "visit_id": "VIS20250105",
+    "visit_type": "住院",
+    "in_date": "2025-12-09T10:00:00",
+    "out_date": "2025-12-16T11:00:00",
+    "hospitalization_days": 7,
+    "admit_dept": "内分泌科",
+    "discharge_dept": "内分泌科",
+    "admit_diagnosis": "多尿待查",
+    "discharge_diagnosis": "糖尿病酮症酸中毒\n2型糖尿病\n糖尿病肾病"
+  },
+
+  "admit_diagnosis": {
+    "code": "R35.000",
+    "name": "多尿待查",
+    "time": "2025-12-09T10:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R35.000",
+      "name": "多尿待查",
+      "time": "2025-12-09T10:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "E10.500",
+      "name": "糖尿病酮症酸中毒",
+      "time": "2025-12-09T10:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-16T11:00:00",
+      "time": "2025-12-16T11:00:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "N18.900",
+      "name": "糖尿病肾病",
+      "time": "2025-12-16T11:00:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-09T10:00:00",
+      "temperature": 37.8,
+      "blood_pressure_systolic": 138,
+      "blood_pressure_diastolic": 82,
+      "heart_rate": 88,
+      "respiration": 24
+    },
+    {
+      "time": "2025-12-10T09:00:00",
+      "temperature": 38.2,
+      "blood_pressure_systolic": 132,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 92,
+      "respiration": 28
+    },
+    {
+      "time": "2025-12-16T10:30:00",
+      "temperature": 36.8,
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 76,
+      "heart_rate": 74,
+      "respiration": 18
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250105-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-09",
+      "dept": "内分泌科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-09",
+      "dept": "内分泌科",
+      "cost": 30.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-003",
+      "item_code": "406000001",
+      "item_name": "血气分析",
+      "category": "检查",
+      "date": "2025-12-09",
+      "dept": "检验科",
+      "cost": 85.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250105-004",
+      "item_code": "407000001",
+      "item_name": "电解质全套",
+      "category": "检查",
+      "date": "2025-12-09",
+      "dept": "检验科",
+      "cost": 68.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250105-005",
+      "item_code": "407000002",
+      "item_name": "肾功能四项",
+      "category": "检查",
+      "date": "2025-12-10",
+      "dept": "检验科",
+      "cost": 95.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250105-006",
+      "item_code": "203000065",
+      "item_name": "胰岛素注射液",
+      "category": "药品",
+      "date": "2025-12-09",
+      "dept": "内分泌科",
+      "cost": 45.60,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-007",
+      "item_code": "203000072",
+      "item_name": "重组人胰岛素注射液",
+      "category": "药品",
+      "date": "2025-12-10",
+      "dept": "内分泌科",
+      "cost": 88.50,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-008",
+      "item_code": "207000001",
+      "item_name": "静脉输液",
+      "category": "治疗",
+      "date": "2025-12-09",
+      "dept": "内分泌科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-009",
+      "item_code": "207000002",
+      "item_name": "静脉输液",
+      "category": "治疗",
+      "date": "2025-12-08",
+      "dept": "内分泌科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250105-010",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-16",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 592.10,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250105-001",
+      "code": "38.9400",
+      "name": "中心静脉置管",
+      "time": "2025-12-09T14:00:00",
+      "dept": "内分泌科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250105",
+    "settlement_time": "2025-12-16T11:30:00",
+    "drg_group": "CA19A",
+    "drg_name": "糖尿病伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "E11.900",
+        "name": "2型糖尿病",
+        "type": "主要诊断"
+      },
+      {
+        "code": "E10.500",
+        "name": "糖尿病酮症酸中毒",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "38.9400",
+        "name": "中心静脉置管",
+        "type": "其他操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 592.10,
+      "self_pay": 124.34,
+      "insurance_pay": 467.76,
+      "remark": "⚠️ 存在时间戳错误异常：静脉输液费用记录时间为2025-12-08，早于入院时间（2025-12-09 10:00）；出院诊断中的'糖尿病肾病'时间戳（2025-12-16）与入院诊断中的'糖尿病酮症酸中毒'时间戳（2025-12-09）存在逻辑矛盾，且keto诊断应在入院时即已确诊而非出院时。"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "多尿、乏力5天",
+    "history_of_present_illness": "患者5天前出现多尿、乏力，症状加重。",
+    "history_of_past_illness": "糖尿病病史10年。",
+    "physical_examination": "T37.8℃,呼吸深快，呼气有烂苹果味。",
+    "course_of_injury": "入院时即诊断为糖尿病酮症酸中毒，予抢救治疗。但病历记录中存在时间穿越现象：入院前费用记录、诊断时间戳混乱。",
+    "discharge_instructions": "继续胰岛素治疗，定期监测血糖肾功能。"
+  },
+  "anomaly_notes": {
+    "type": "时间戳错误",
+    "description": "患者入院时间为2025-12-09 10:00，但费用记录显示2025-12-08（入院前一天）已产生静脉输液费用。出院诊断为'糖尿病肾病'，但入院时患者已表现为糖尿病酮症酸中毒，说明糖尿病控制不佳，入院记录显示糖尿病病史10年，糖尿病肾病应为长期并发症而非出院新发诊断。此外，入院时即应诊断酮症酸中毒，但记录显示该诊断为入院诊断而非出院诊断的补充。",
+    "suspicious_pattern": "时间倒流 - 费用产生于入院前；诊断时间混乱 - 应在入院时确诊的疾病被记录为出院时诊断。",
+    "risk_level": "高风险"
+  }
+}

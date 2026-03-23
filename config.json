@@ -1,0 +1,39 @@
+{
+  "rules": {
+    "timeLogic": {
+      "costInversion": {
+        "enabled": true,
+        "multiplier": 1.5,
+        "timeWindowDays": 3
+      },
+      "diagnosisPostponement": {
+        "enabled": true,
+        "severityThreshold": 0.7
+      },
+      "timeTravelJump": {
+        "enabled": true,
+        "allowNegativeIntervalSeconds": 0
+      }
+    },
+    "diagnosisTreatmentMatch": {
+      "enabled": true,
+      "minMatchScore": 0.6
+    }
+  },
+  "riskScoring": {
+    "weights": {
+      "timeAnomalies": 0.4,
+      "logicContradictions": 0.3,
+      "llmAssessment": 0.3
+    },
+    "thresholds": {
+      "low": 40,
+      "medium": 70
+    }
+  },
+  "llm": {
+    "defaultModel": "gpt-4",
+    "maxRetries": 3,
+    "timeoutSeconds": 30
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "patient_id": "PAT20250102",
+  "patient_name": "周建平",
+  "gender": "男",
+  "age": 55,
+  "identification": "310115197003214567",
+  "contact": "13300133013",
+  "emergency_contact": "吴敏|13300133014",
+  "insurance_type": "城乡居民医保",
+  "insurance_number": "CMS20250102",
+
+  "visit_info": {
+    "visit_id": "VIS20250102",
+    "visit_type": "住院",
+    "in_date": "2025-12-03T10:00:00",
+    "out_date": "2025-12-12T09:00:00",
+    "hospitalization_days": 9,
+    "admit_dept": "消化内科",
+    "discharge_dept": "消化内科",
+    "admit_diagnosis": "胃痛待查",
+    "discharge_diagnosis": "胃癌\n幽门螺杆菌感染"
+  },
+
+  "admit_diagnosis": {
+    "code": "R10.100",
+    "name": "胃痛待查",
+    "time": "2025-12-03T10:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R10.100",
+      "name": "胃痛待查",
+      "time": "2025-12-03T10:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "C16.900",
+      "name": "胃癌",
+      "time": "2025-12-12T08:30:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "A49.000",
+      "name": "幽门螺杆菌感染",
+      "time": "2025-12-12T08:30:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-03T10:00:00",
+      "temperature": 36.5,
+      "blood_pressure_systolic": 126,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 72,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-07T09:00:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 80,
+      "heart_rate": 74,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-12T08:00:00",
+      "temperature": 36.4,
+      "blood_pressure_systolic": 124,
+      "blood_pressure_diastolic": 76,
+      "heart_rate": 70,
+      "respiration": 16
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250102-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-03",
+      "dept": "消化内科",
+      "cost": 25.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250102-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-03",
+      "dept": "消化内科",
+      "cost": 30.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250102-003",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-03",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-004",
+      "item_code": "402000015",
+      "item_name": "肿瘤标志物",
+      "category": "检查",
+      "date": "2025-12-04",
+      "dept": "检验科",
+      "cost": 380.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-005",
+      "item_code": "411000001",
+      "item_name": "胃镜检查",
+      "category": "检查",
+      "date": "2025-12-04",
+      "dept": "内镜中心",
+      "cost": 480.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-006",
+      "item_code": "301000001",
+      "item_name": "胃镜下活检",
+      "category": "治疗",
+      "date": "2025-12-04",
+      "dept": "内镜中心",
+      "cost": 260.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-007",
+      "item_code": "203000022",
+      "item_name": "奥美拉唑肠溶胶囊",
+      "category": "药品",
+      "date": "2025-12-04",
+      "dept": "消化内科",
+      "cost": 18.60,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250102-008",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-20",
+      "dept": "消化内科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250102-009",
+      "item_code": "411000002",
+      "item_name": "病理检查",
+      "category": "检查",
+      "date": "2025-12-21",
+      "dept": "病理科",
+      "cost": 850.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-010",
+      "item_code": "409000001",
+      "item_name": "腹部增强CT",
+      "category": "检查",
+      "date": "2025-12-22",
+      "dept": "影像科",
+      "cost": 1200.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250102-011",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-12",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 3362.20,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250102-001",
+      "code": "01.2300",
+      "name": "胃镜检查",
+      "time": "2025-12-04T10:00:00",
+      "dept": "内镜中心",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250102",
+    "settlement_time": "2025-12-12T09:30:00",
+    "drg_group": "DG19A",
+    "drg_name": "消化道肿瘤化疗",
+    "diagnoses": [
+      {
+        "code": "C16.900",
+        "name": "胃癌",
+        "type": "主要诊断"
+      },
+      {
+        "code": "A49.000",
+        "name": "幽门螺杆菌感染",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [],
+    "cost_breakdown": {
+      "total_cost": 3362.20,
+      "self_pay": 706.06,
+      "insurance_pay": 2656.14,
+      "remark": "⚠️ 存在诊断后置异常：入院诊断为'胃痛待查'，出院诊断为'胃癌'，但病理报告、增强CT等关键检查记录都在出院后（2025-12-20至2025-12-22），结算时间早于确诊时间。"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "上腹痛2周",
+    "history_of_present_illness": "患者2周前开始上腹痛，入院检查。",
+    "history_of_past_illness": "否认重大疾病史。",
+    "physical_examination": "T36.5℃,上腹轻压痛。",
+    "course_of_injury": "入院时诊断为胃痛待查，予对症治疗。出院当天（2025-12-12）办理出院，但关键确诊检查（病理、增强CT）均在出院后进行，时间逻辑明显矛盾。",
+    "discharge_instructions": "根据病理结果进一步治疗。"
+  },
+  "anomaly_notes": {
+    "type": "诊断后置",
+    "description": "患者入院诊断为'胃痛待查'，出院诊断为'胃癌'，但诊断为胃癌所必需的关键检查（病理检查2025-12-21、腹部增强CT2025-12-22）均在出院（2025-12-12）之后完成。DRG结算在诊断明确之前就已完成，涉嫌诊断高编。",
+    "suspicious_pattern": "出院诊断与入院诊断差异巨大（从非特异性症状到恶性肿瘤），且确诊所需的核心检查都在出院后进行，时间顺序倒置。",
+    "risk_level": "高风险"
+  }
+}

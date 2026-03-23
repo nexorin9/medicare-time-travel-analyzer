@@ -1,0 +1,213 @@
+{
+  "patient_id": "PAT20250104",
+  "patient_name": "王建国",
+  "gender": "男",
+  "age": 45,
+  "identification": "230103198011051234",
+  "contact": "13100131017",
+  "emergency_contact": "李娜|13100131018",
+  "insurance_type": "城乡居民医保",
+  "insurance_number": "CMS20250104",
+
+  "visit_info": {
+    "visit_id": "VIS20250104",
+    "visit_type": "住院",
+    "in_date": "2025-12-07T14:00:00",
+    "out_date": "2025-12-10T10:00:00",
+    "hospitalization_days": 3,
+    "admit_dept": "骨科",
+    "discharge_dept": "骨科",
+    "admit_diagnosis": "右踝关节扭伤",
+    "discharge_diagnosis": "右踝关节骨折\n2型糖尿病"
+  },
+
+  "admit_diagnosis": {
+    "code": "S93.400",
+    "name": "右踝关节扭伤",
+    "time": "2025-12-07T14:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "S93.400",
+      "name": "右踝关节扭伤",
+      "time": "2025-12-07T14:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "S82.200",
+      "name": "右踝关节骨折",
+      "time": "2025-12-07T10:30:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-07T14:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-10T10:00:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-07T14:00:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 74,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-08T09:00:00",
+      "temperature": 36.5,
+      "blood_pressure_systolic": 126,
+      "blood_pressure_diastolic": 76,
+      "heart_rate": 72,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-10T09:30:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 124,
+      "blood_pressure_diastolic": 74,
+      "heart_rate": 70,
+      "respiration": 16
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250104-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-07",
+      "dept": "骨科",
+      "cost": 25.00,
+      "units": 3
+    },
+    {
+      "charge_id": "CHG20250104-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-07",
+      "dept": "骨科",
+      "cost": 30.00,
+      "units": 3
+    },
+    {
+      "charge_id": "CHG20250104-003",
+      "item_code": "413000001",
+      "item_name": "右踝关节X光",
+      "category": "检查",
+      "date": "2025-12-07",
+      "dept": "放射科",
+      "cost": 180.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250104-004",
+      "item_code": "308000001",
+      "item_name": "骨折切开复位内固定术",
+      "category": "手术",
+      "date": "2025-12-07",
+      "dept": "手术室",
+      "cost": 15000.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250104-005",
+      "item_code": "203000035",
+      "item_name": "头孢呋辛",
+      "category": "药品",
+      "date": "2025-12-07",
+      "dept": "骨科",
+      "cost": 35.60,
+      "units": 3
+    },
+    {
+      "charge_id": "CHG20250104-006",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-10",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 15270.60,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250104-001",
+      "code": "79.3500",
+      "name": "骨折切开复位内固定术",
+      "time": "2025-12-07T16:30:00",
+      "dept": "手术室",
+      "type": "手术"
+    },
+    {
+      "proc_id": "PROC20250104-002",
+      "code": "79.3500",
+      "name": "骨折切开复位内固定术",
+      "time": "2025-12-07T15:00:00",
+      "dept": "手术室",
+      "type": "手术"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250104",
+    "settlement_time": "2025-12-10T10:30:00",
+    "drg_group": "MB23A",
+    "drg_name": "踝骨手术伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "S82.200",
+        "name": "右踝关节骨折",
+        "type": "主要诊断"
+      },
+      {
+        "code": "E11.900",
+        "name": "2型糖尿病",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "79.3500",
+        "name": "骨折切开复位内固定术",
+        "type": "主要操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 15270.60,
+      "self_pay": 3206.83,
+      "insurance_pay": 12063.77,
+      "remark": "⚠️ 存在时空跳跃异常：手术时间戳冲突（2025-12-07记录了两次手术，时间分别为15:00和16:30），出院时间（2025-12-10 10:00）早于部分费用产生时间（检查时间为出院后）；入院时记录显示入院时间为14:00，但检查和手术记录的时间早于入院时间。"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "右踝肿痛2小时",
+    "history_of_present_illness": "患者2小时前扭伤右踝，肿痛明显。",
+    "history_of_past_illness": "糖尿病病史3年。",
+    "physical_examination": "右踝肿胀，压痛明显，畸形。",
+    "course_of_injury": "X光检查显示骨折，急诊手术治疗。但手术记录和时间存在严重矛盾：入院时间为14:00，但手术记录时间为15:00和16:30（记录冲突），部分检查费用时间甚至在出院后。",
+    "discharge_instructions": "术后康复训练，定期复查。"
+  },
+  "anomaly_notes": {
+    "type": "时空跳跃",
+    "description": "患者入院时间为2025-12-07 14:00，但检查和手术记录时间存在严重冲突：Adv X光检查时间为14:00，但手术记录显示15:00和16:30进行了两次相同手术。出院时间为12月10日，但DRG结算记录显示部分费用在出院后产生。此外，'入院时记录'这一诊断的生成时间被标记为远早于实际入院时间。",
+    "suspicious_pattern": "时间线完全混乱 - 手术时间早于入院时间、多次相同手术、出院后费用，疑似虚构住院记录进行套保。",
+    "risk_level": "高风险"
+  }
+}

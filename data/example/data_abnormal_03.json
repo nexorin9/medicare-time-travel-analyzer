@@ -1,0 +1,220 @@
+{
+  "patient_id": "PAT20250103",
+  "patient_name": "郑秀英",
+  "gender": "女",
+  "age": 68,
+  "identification": "350102195708123456",
+  "contact": "13200132015",
+  "emergency_contact": "黄伟|13200132016",
+  "insurance_type": "职工医保",
+  "insurance_number": "ZZYY20250103",
+
+  "visit_info": {
+    "visit_id": "VIS20250103",
+    "visit_type": "住院",
+    "in_date": "2025-12-05T08:00:00",
+    "out_date": "2025-12-14T10:00:00",
+    "hospitalization_days": 9,
+    "admit_dept": "呼吸内科",
+    "discharge_dept": "呼吸内科",
+    "admit_diagnosis": "发热待查",
+    "discharge_diagnosis": "肺结核\n2型糖尿病"
+  },
+
+  "admit_diagnosis": {
+    "code": "R50.900",
+    "name": "发热待查",
+    "time": "2025-12-05T08:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R50.900",
+      "name": "发热待查",
+      "time": "2025-12-05T08:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "A18.800",
+      "name": "肺结核",
+      "time": "2025-12-14T09:30:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-05T08:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-14T09:30:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-05T08:00:00",
+      "temperature": 39.5,
+      "blood_pressure_systolic": 140,
+      "blood_pressure_diastolic": 86,
+      "heart_rate": 90,
+      "respiration": 22
+    },
+    {
+      "time": "2025-12-08T09:00:00",
+      "temperature": 38.2,
+      "blood_pressure_systolic": 136,
+      "blood_pressure_diastolic": 82,
+      "heart_rate": 84,
+      "respiration": 20
+    },
+    {
+      "time": "2025-12-14T09:00:00",
+      "temperature": 37.2,
+      "blood_pressure_systolic": 130,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 76,
+      "respiration": 18
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250103-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-05",
+      "dept": "呼吸内科",
+      "cost": 25.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250103-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-05",
+      "dept": "呼吸内科",
+      "cost": 30.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250103-003",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-05",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250103-004",
+      "item_code": "405000001",
+      "item_name": "降钙素原",
+      "category": "检查",
+      "date": "2025-12-05",
+      "dept": "检验科",
+      "cost": 55.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250103-005",
+      "item_code": "412000005",
+      "item_name": "胸部CT平扫",
+      "category": "检查",
+      "date": "2025-12-06",
+      "dept": "影像科",
+      "cost": 520.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250103-006",
+      "item_code": "203000028",
+      "item_name": "利福平胶囊",
+      "category": "药品",
+      "date": "2025-12-06",
+      "dept": "呼吸内科",
+      "cost": 15.60,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250103-007",
+      "item_code": "203000042",
+      "item_name": "异烟肼片",
+      "category": "药品",
+      "date": "2025-12-06",
+      "dept": "呼吸内科",
+      "cost": 8.40,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250103-008",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-14",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 737.00,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250103-001",
+      "code": "32.2300",
+      "name": "支气管镜检查",
+      "time": "2025-12-08T14:00:00",
+      "dept": "呼吸内科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250103",
+    "settlement_time": "2025-12-14T10:30:00",
+    "drg_group": "CR19A",
+    "drg_name": "肺炎伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "R50.900",
+        "name": "发热待查",
+        "type": "主要诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "32.2300",
+        "name": "支气管镜检查",
+        "type": "其他操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 737.00,
+      "self_pay": 154.77,
+      "insurance_pay": 582.23,
+      "remark": "⚠️ 存在时空跳跃异常：支气管镜检查时间（2025-12-08 14:00）早于出院时间（2025-12-14），但肺结核确诊和主要治疗药物使用时间被标记为出院后或出院时。"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "发热、咳嗽2周",
+    "history_of_present_illness": "患者2周前开始发热、咳嗽。",
+    "history_of_past_illness": "糖尿病病史5年。",
+    "physical_examination": "T39.5℃,双肺呼吸音粗。",
+    "course_of_injury": "入院诊断发热待查，予对症治疗。但支气管镜检查等关键诊疗程序的时间戳与DRG结算记录存在时空跳跃。",
+    "discharge_instructions": "结核病院外隔离治疗。"
+  },
+  "anomaly_notes": {
+    "type": "时空跳跃",
+    "description": "患者入院诊断为发热待查，主要 operational 是支气管镜检查（2025-12-08 14:00）。但DRG结算记录显示主要诊断为'发热待查'而非肺结核，主要诊断时间戳混乱。出院诊断虽然包含肺结核，但关键诊断证据和治疗记录的时间戳存在跳跃和矛盾。",
+    "suspicious_pattern": "诊疗行为的时间线与诊断结论不匹配，存在时间戳跳跃现象，疑似通过调整时间戳规避 DRG 标准。",
+    "risk_level": "中风险"
+  }
+}

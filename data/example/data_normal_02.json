@@ -1,0 +1,245 @@
+{
+  "patient_id": "PAT20250002",
+  "patient_name": "王秀兰",
+  "gender": "女",
+  "age": 72,
+  "identification": "110102195307231234",
+  "contact": "13900139003",
+  "emergency_contact": "赵建国|13900139004",
+  "insurance_type": "城乡居民医保",
+  "insurance_number": " MSM20250002",
+
+  "visit_info": {
+    "visit_id": "VIS20250002",
+    "visit_type": "住院",
+    "in_date": "2025-12-05T10:15:00",
+    "out_date": "2025-12-14T09:45:00",
+    "hospitalization_days": 9,
+    "admit_dept": "神经内科",
+    "discharge_dept": "神经内科",
+    "admit_diagnosis": "头痛待查",
+    "discharge_diagnosis": "脑梗死后遗症\n高血压3级"
+  },
+
+  "admit_diagnosis": {
+    "code": "R51",
+    "name": "头痛待查",
+    "time": "2025-12-05T10:15:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R51",
+      "name": "头痛待查",
+      "time": "2025-12-05T10:15:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "I67.200",
+      "name": "脑梗死后遗症",
+      "time": "2025-12-07T11:20:00",
+      "type": "补充诊断"
+    },
+    {
+      "code": "I10",
+      "name": "原发性高血压3级",
+      "time": "2025-12-08T14:30:00",
+      "type": "补充诊断"
+    },
+    {
+      "code": "I67.200",
+      "name": "脑梗死后遗症",
+      "time": "2025-12-14T09:45:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "I10",
+      "name": "原发性高血压3级",
+      "time": "2025-12-14T09:45:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-05T10:15:00",
+      "temperature": 36.7,
+      "blood_pressure_systolic": 178,
+      "blood_pressure_diastolic": 102,
+      "heart_rate": 82,
+      "respiration": 18
+    },
+    {
+      "time": "2025-12-08T09:30:00",
+      "temperature": 36.5,
+      "blood_pressure_systolic": 162,
+      "blood_pressure_diastolic": 96,
+      "heart_rate": 78,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-14T09:30:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 156,
+      "blood_pressure_diastolic": 92,
+      "heart_rate": 76,
+      "respiration": 16
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250002-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-05",
+      "dept": "神经内科",
+      "cost": 25.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250002-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-05",
+      "dept": "神经内科",
+      "cost": 30.00,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250002-003",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-05",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250002-004",
+      "item_code": "402000015",
+      "item_name": "血脂四项",
+      "category": "检查",
+      "date": "2025-12-06",
+      "dept": "检验科",
+      "cost": 65.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250002-005",
+      "item_code": "412000001",
+      "item_name": "头颅MRI平扫",
+      "category": "检查",
+      "date": "2025-12-06",
+      "dept": "影像科",
+      "cost": 850.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250002-006",
+      "item_code": "412000002",
+      "item_name": "头颅MRIDWI",
+      "category": "检查",
+      "date": "2025-12-07",
+      "dept": "影像科",
+      "cost": 1200.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250002-007",
+      "item_code": "203000018",
+      "item_name": "阿司匹林肠溶片",
+      "category": "药品",
+      "date": "2025-12-06",
+      "dept": "神经内科",
+      "cost": 28.50,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250002-008",
+      "item_code": "203000045",
+      "item_name": "阿托伐他汀钙片",
+      "category": "药品",
+      "date": "2025-12-06",
+      "dept": "神经内科",
+      "cost": 56.80,
+      "units": 9
+    },
+    {
+      "charge_id": "CHG20250002-009",
+      "item_code": "501000002",
+      "item_name": "肌电图检查",
+      "category": "检查",
+      "date": "2025-12-10",
+      "dept": "肌电图室",
+      "cost": 180.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250002-010",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-14",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 2511.30,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250002-001",
+      "code": "01.0400",
+      "name": "腰椎穿刺术",
+      "time": "2025-12-06T14:00:00",
+      "dept": "神经内科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250002",
+    "settlement_time": "2025-12-14T10:15:00",
+    "drg_group": "NC01A",
+    "drg_name": "脑梗死伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "I67.200",
+        "name": "脑梗死后遗症",
+        "type": "主要诊断"
+      },
+      {
+        "code": "I10",
+        "name": "原发性高血压3级",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "01.0400",
+        "name": "腰椎穿刺术",
+        "type": "主要操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 2511.30,
+      "self_pay": 527.37,
+      "insurance_pay": 1983.93,
+      "remark": "符合医保报销政策，无异常"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "头晕伴肢体乏力1周",
+    "history_of_present_illness": "患者1周前无明显诱因出现头晕，伴右侧肢体乏力，外院就诊。",
+    "history_of_past_illness": "高血压病史8年。",
+    "physical_examination": "T36.6℃, BP156/92mmHg。右侧肢体肌力IV级。",
+    "course_of_injury": "入院后完善检查，诊断为脑梗死，予抗血小板、降压等治疗。",
+    "discharge_instructions": "继续康复训练，规律服药，定期复查。"
+  }
+}

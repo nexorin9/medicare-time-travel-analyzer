@@ -1,0 +1,272 @@
+{
+  "patient_id": "PAT20250005",
+  "patient_name": "黄志远",
+  "gender": "男",
+  "age": 78,
+  "identification": "440103194702187890",
+  "contact": "13500135009",
+  "emergency_contact": "卓慧|13500135010",
+  "insurance_type": "职工医保",
+  "insurance_number": "ZZYY20250005",
+
+  "visit_info": {
+    "visit_id": "VIS20250005",
+    "visit_type": "住院",
+    "in_date": "2025-12-12T11:00:00",
+    "out_date": "2025-12-22T15:00:00",
+    "hospitalization_days": 10,
+    "admit_dept": "呼吸内科",
+    "discharge_dept": "呼吸内科",
+    "admit_diagnosis": "咳嗽待查",
+    "discharge_diagnosis": "社区获得性肺炎\n慢性阻塞性肺疾病\n2型糖尿病"
+  },
+
+  "admit_diagnosis": {
+    "code": "R50.900",
+    "name": "咳嗽待查",
+    "time": "2025-12-12T11:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R50.900",
+      "name": "咳嗽待查",
+      "time": "2025-12-12T11:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "J18.900",
+      "name": "社区获得性肺炎",
+      "time": "2025-12-12T15:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "J44.900",
+      "name": "慢性阻塞性肺疾病",
+      "time": "2025-12-13T10:00:00",
+      "type": "补充诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-12T11:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "J18.900",
+      "name": "社区获得性肺炎",
+      "time": "2025-12-22T15:00:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "J44.900",
+      "name": "慢性阻塞性肺疾病",
+      "time": "2025-12-22T15:00:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-22T15:00:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-12T11:00:00",
+      "temperature": 39.2,
+      "blood_pressure_systolic": 142,
+      "blood_pressure_diastolic": 88,
+      "heart_rate": 96,
+      "respiration": 24
+    },
+    {
+      "time": "2025-12-14T09:00:00",
+      "temperature": 37.8,
+      "blood_pressure_systolic": 138,
+      "blood_pressure_diastolic": 84,
+      "heart_rate": 84,
+      "respiration": 20
+    },
+    {
+      "time": "2025-12-22T14:30:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 132,
+      "blood_pressure_diastolic": 80,
+      "heart_rate": 76,
+      "respiration": 18
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250005-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 25.00,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 30.00,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-003",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-12",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250005-004",
+      "item_code": "405000001",
+      "item_name": "降钙素原",
+      "category": "检查",
+      "date": "2025-12-12",
+      "dept": "检验科",
+      "cost": 55.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250005-005",
+      "item_code": "412000005",
+      "item_name": "胸部CT平扫",
+      "category": "检查",
+      "date": "2025-12-12",
+      "dept": "影像科",
+      "cost": 520.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250005-006",
+      "item_code": "203000035",
+      "item_name": "头孢哌酮钠舒巴坦钠",
+      "category": "药品",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 86.40,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-007",
+      "item_code": "203000058",
+      "item_name": "氨溴索注射液",
+      "category": "药品",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 32.50,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-008",
+      "item_code": "206000001",
+      "item_name": "吸氧",
+      "category": "治疗",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 15.00,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-009",
+      "item_code": "203000012",
+      "item_name": "沙美特罗替卡松吸入气雾剂",
+      "category": "药品",
+      "date": "2025-12-14",
+      "dept": "呼吸内科",
+      "cost": 128.00,
+      "units": 5
+    },
+    {
+      "charge_id": "CHG20250005-010",
+      "item_code": "203000052",
+      "item_name": "二甲双胍片",
+      "category": "药品",
+      "date": "2025-12-12",
+      "dept": "呼吸内科",
+      "cost": 18.60,
+      "units": 10
+    },
+    {
+      "charge_id": "CHG20250005-011",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-22",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 1068.50,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250005-001",
+      "code": "51.2300",
+      "name": "雾化吸入治疗",
+      "time": "2025-12-12T14:00:00",
+      "dept": "呼吸内科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250005",
+    "settlement_time": "2025-12-22T15:30:00",
+    "drg_group": "CR19A",
+    "drg_name": "肺炎伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "J18.900",
+        "name": "社区获得性肺炎",
+        "type": "主要诊断"
+      },
+      {
+        "code": "J44.900",
+        "name": "慢性阻塞性肺疾病",
+        "type": "其他诊断"
+      },
+      {
+        "code": "E11.900",
+        "name": "2型糖尿病",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "51.2300",
+        "name": "雾化吸入治疗",
+        "type": "其他操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 1068.50,
+      "self_pay": 224.39,
+      "insurance_pay": 844.11,
+      "remark": "符合医保报销政策，无异常"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "发热、咳嗽、咳痰5天",
+    "history_of_present_illness": "患者5天前受凉后出现发热、咳嗽、咳痰，伴气促。",
+    "history_of_past_illness": "COPD病史5年，糖尿病病史8年。",
+    "physical_examination": "T39.2℃,R24次/分，双肺呼吸音粗，可闻及湿啰音。",
+    "course_of_injury": "入院后完善检查，诊断为社区获得性肺炎，予抗感染、对症治疗。",
+    "discharge_instructions": "继续吸入药物治疗，接种肺炎疫苗，定期复查。"
+  }
+}

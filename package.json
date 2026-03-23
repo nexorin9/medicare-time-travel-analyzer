@@ -1,0 +1,48 @@
+{
+  "name": "medicare-time-travel-analyzer",
+  "version": "1.0.0",
+  "description": "医保结算时间旅行分析器 - 将 DRG/DIP 结算视为时间旅行，检测结算数据中的时间逻辑冲突",
+  "main": "dist/cli/index.js",
+  "types": "dist/cli/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint 'src/**/*.ts'",
+    "start": "node dist/cli/index.js",
+    "generate": "node dist/cli/index.js generate",
+    "analyze": "node dist/cli/index.js analyze",
+    "report": "node dist/cli/index.js report",
+    "demo": "node dist/cli/index.js demo",
+    "clean": "rm -rf dist node_modules"
+  },
+  "keywords": [
+    "medicare",
+    "drg",
+    "dip",
+    "claims-analysis",
+    "qlity-control",
+    "healthcare"
+  ],
+  "author": "ChaosForge",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "@types/uuid": "^10.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-progress": "^3.12.0",
+    "commander": "^11.1.0",
+    "figlet": "^1.7.0",
+    "json2csv": "^5.0.7",
+    "ora": "^7.0.0",
+    "uuid": "^9.0.1"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "patient_id": "PAT20250003",
+  "patient_name": "李建国",
+  "gender": "男",
+  "age": 65,
+  "identification": "210203196005147890",
+  "contact": "13700137005",
+  "emergency_contact": "王芳|13700137006",
+  "insurance_type": "职工医保",
+  "insurance_number": "ZZYY20250003",
+
+  "visit_info": {
+    "visit_id": "VIS20250003",
+    "visit_type": "住院",
+    "in_date": "2025-12-08T08:00:00",
+    "out_date": "2025-12-15T16:30:00",
+    "hospitalization_days": 7,
+    "admit_dept": "普外科",
+    "discharge_dept": "普外科",
+    "admit_diagnosis": "腹痛待查",
+    "discharge_diagnosis": "急性阑尾炎\n2型糖尿病"
+  },
+
+  "admit_diagnosis": {
+    "code": "R10.900",
+    "name": "腹痛待查",
+    "time": "2025-12-08T08:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R10.900",
+      "name": "腹痛待查",
+      "time": "2025-12-08T08:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "K35.800",
+      "name": "急性阑尾炎",
+      "time": "2025-12-08T10:30:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-08T08:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "K35.800",
+      "name": "急性阑尾炎",
+      "time": "2025-12-15T16:30:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "E11.900",
+      "name": "2型糖尿病",
+      "time": "2025-12-15T16:30:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-08T08:00:00",
+      "temperature": 38.2,
+      "blood_pressure_systolic": 138,
+      "blood_pressure_diastolic": 86,
+      "heart_rate": 88,
+      "respiration": 20
+    },
+    {
+      "time": "2025-12-09T08:00:00",
+      "temperature": 37.1,
+      "blood_pressure_systolic": 132,
+      "blood_pressure_diastolic": 82,
+      "heart_rate": 76,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-15T16:00:00",
+      "temperature": 36.5,
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 72,
+      "respiration": 16
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250003-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-08",
+      "dept": "普外科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250003-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-08",
+      "dept": "普外科",
+      "cost": 30.00,
+      "units": 2
+    },
+    {
+      "charge_id": "CHG20250003-003",
+      "item_code": "120100003",
+      "item_name": "二级护理",
+      "category": "护理",
+      "date": "2025-12-10",
+      "dept": "普外科",
+      "cost": 15.00,
+      "units": 5
+    },
+    {
+      "charge_id": "CHG20250003-004",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-08",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250003-005",
+      "item_code": "404000012",
+      "item_name": "腹部B超",
+      "category": "检查",
+      "date": "2025-12-08",
+      "dept": "超声科",
+      "cost": 120.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250003-006",
+      "item_code": "310100001",
+      "item_name": "阑尾切除术",
+      "category": "手术",
+      "date": "2025-12-08",
+      "dept": "手术室",
+      "cost": 8500.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250003-007",
+      "item_code": "203000001",
+      "item_name": "头孢曲松钠",
+      "category": "药品",
+      "date": "2025-12-08",
+      "dept": "普外科",
+      "cost": 45.60,
+      "units": 3
+    },
+    {
+      "charge_id": "CHG20250003-008",
+      "item_code": "203000028",
+      "item_name": "胰岛素注射液",
+      "category": "药品",
+      "date": "2025-12-08",
+      "dept": "普外科",
+      "cost": 38.50,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250003-009",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-15",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 8761.70,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250003-001",
+      "code": "47.0100",
+      "name": "阑尾切除术",
+      "time": "2025-12-08T14:00:00",
+      "dept": "普外科",
+      "type": "手术"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250003",
+    "settlement_time": "2025-12-15T17:00:00",
+    "drg_group": "GB21A",
+    "drg_name": "阑尾切除术伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "K35.800",
+        "name": "急性阑尾炎",
+        "type": "主要诊断"
+      },
+      {
+        "code": "E11.900",
+        "name": "2型糖尿病",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "47.0100",
+        "name": "阑尾切除术",
+        "type": "主要操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 8761.70,
+      "self_pay": 1840.96,
+      "insurance_pay": 6920.74,
+      "remark": "符合医保报销政策，无异常"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "右下腹痛6小时",
+    "history_of_present_illness": "患者6小时前出现右下腹痛，呈持续性，伴恶心 vomit",
+    "history_of_past_illness": "糖尿病病史3年。",
+    "physical_examination": "T38.2℃,右下腹压痛反跳痛阳性。",
+    "course_of_injury": "急诊手术治疗，术后恢复良好。",
+    "discharge_instructions": "低糖饮食，定期换药，1周后门诊复诊。"
+  }
+}

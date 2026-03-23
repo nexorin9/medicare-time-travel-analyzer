@@ -1,0 +1,249 @@
+{
+  "patient_id": "PAT20250101",
+  "patient_name": "刘伟强",
+  "gender": "男",
+  "age": 62,
+  "identification": "440304196306152345",
+  "contact": "13400134011",
+  "emergency_contact": "张玲|13400134012",
+  "insurance_type": "职工医保",
+  "insurance_number": "ZZYY20250101",
+
+  "visit_info": {
+    "visit_id": "VIS20250101",
+    "visit_type": "住院",
+    "in_date": "2025-12-01T09:00:00",
+    "out_date": "2025-12-08T14:00:00",
+    "hospitalization_days": 7,
+    "admit_dept": "心血管内科",
+    "discharge_dept": "心血管内科",
+    "admit_diagnosis": "心悸待查",
+    "discharge_diagnosis": "急性心肌梗死\n高血压3级"
+  },
+
+  "admit_diagnosis": {
+    "code": "R00.000",
+    "name": "心悸待查",
+    "time": "2025-12-01T09:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "R00.000",
+      "name": "心悸待查",
+      "time": "2025-12-01T09:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "I21.900",
+      "name": "急性心肌梗死",
+      "time": "2025-12-08T10:30:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "I10",
+      "name": "原发性高血压3级",
+      "time": "2025-12-08T14:00:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-01T09:00:00",
+      "temperature": 36.8,
+      "blood_pressure_systolic": 148,
+      "blood_pressure_diastolic": 92,
+      "heart_rate": 88,
+      "respiration": 20
+    },
+    {
+      "time": "2025-12-05T09:00:00",
+      "temperature": 37.2,
+      "blood_pressure_systolic": 152,
+      "blood_pressure_diastolic": 94,
+      "heart_rate": 92,
+      "respiration": 22
+    },
+    {
+      "time": "2025-12-08T13:30:00",
+      "temperature": 37.8,
+      "blood_pressure_systolic": 168,
+      "blood_pressure_diastolic": 100,
+      "heart_rate": 102,
+      "respiration": 26
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250101-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-01",
+      "dept": "心血管内科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250101-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-01",
+      "dept": "心血管内科",
+      "cost": 30.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250101-003",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-02",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250101-004",
+      "item_code": "402000015",
+      "item_name": "血脂四项",
+      "category": "检查",
+      "date": "2025-12-03",
+      "dept": "检验科",
+      "cost": 65.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250101-005",
+      "item_code": "203000005",
+      "item_name": "络活喜",
+      "category": "药品",
+      "date": "2025-12-02",
+      "dept": "心血管内科",
+      "cost": 22.50,
+      "units": 6
+    },
+    {
+      "charge_id": "CHG20250101-006",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-15",
+      "dept": "心血管内科",
+      "cost": 25.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250101-007",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-15",
+      "dept": "心血管内科",
+      "cost": 30.00,
+      "units": 7
+    },
+    {
+      "charge_id": "CHG20250101-008",
+      "item_code": "401000001",
+      "item_name": "血常规",
+      "category": "检查",
+      "date": "2025-12-16",
+      "dept": "检验科",
+      "cost": 28.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250101-009",
+      "item_code": "402000015",
+      "item_name": "血脂四项",
+      "category": "检查",
+      "date": "2025-12-17",
+      "dept": "检验科",
+      "cost": 65.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250101-010",
+      "item_code": "203000005",
+      "item_name": "络活喜",
+      "category": "药品",
+      "date": "2025-12-16",
+      "dept": "心血管内科",
+      "cost": 22.50,
+      "units": 6
+    },
+    {
+      "charge_id": "CHG20250101-011",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-08",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 361.00,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250101-001",
+      "code": "99.2500",
+      "name": "动脉血压监测",
+      "time": "2025-12-02T10:00:00",
+      "dept": "心血管内科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250101",
+    "settlement_time": "2025-12-08T14:30:00",
+    "drg_group": "MC47A",
+    "drg_name": "高血压伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "I10",
+        "name": "原发性高血压3级",
+        "type": "主要诊断"
+      },
+      {
+        "code": "I21.900",
+        "name": "急性心肌梗死",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "99.2500",
+        "name": "动脉血压监测",
+        "type": "主要操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 361.00,
+      "self_pay": 75.81,
+      "insurance_pay": 285.19,
+      "remark": "⚠️ 存在费用倒挂异常：出院后15-17日产生与出院前相同的费用项目，金额完全一致，疑似重复计费"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "胸闷、心悸3天",
+    "history_of_present_illness": "患者3天前始入院，病情平稳。",
+    "history_of_past_illness": "高血压病史5年。",
+    "physical_examination": "T36.8℃, BP148/92mmHg。",
+    "course_of_injury": "入院后完善检查，予降压治疗。但出院后~两周内产生大量与出院前完全相同的费用记录，时间逻辑异常。",
+    "discharge_instructions": "规律服药，定期复查。"
+  },
+  "anomaly_notes": {
+    "type": "费用倒挂",
+    "description": "患者于2025-12-08出院，但在2025-12-15至2025-12-17（出院后7-9天）产生与住院期间完全相同的费用项目（住院诊查费、一级护理、血常规、血脂四项、络活喜），总金额361元。这不符合常理，因为出院后患者不应再产生这些住院费用。",
+    "suspicious_pattern": "出院后费用时间倒挂，且费用项目与出院前住院期间完全重复，金额一致，高度疑似重复计费或虚假记账。",
+    "risk_level": "高风险"
+  }
+}

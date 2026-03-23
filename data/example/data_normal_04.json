@@ -1,0 +1,245 @@
+{
+  "patient_id": "PAT20250004",
+  "patient_name": "陈美珠",
+  "gender": "女",
+  "age": 58,
+  "identification": "330105196709123456",
+  "contact": "13600136007",
+  "emergency_contact": "周明|13600136008",
+  "insurance_type": "城乡居民医保",
+  "insurance_number": "CMS20250004",
+
+  "visit_info": {
+    "visit_id": "VIS20250004",
+    "visit_type": "住院",
+    "in_date": "2025-12-10T09:00:00",
+    "out_date": "2025-12-18T11:00:00",
+    "hospitalization_days": 8,
+    "admit_dept": "骨科",
+    "discharge_dept": "骨科",
+    "admit_diagnosis": "腰腿痛待查",
+    "discharge_diagnosis": "腰椎间盘突出症\n骨质疏松症"
+  },
+
+  "admit_diagnosis": {
+    "code": "M54.500",
+    "name": "腰腿痛待查",
+    "time": "2025-12-10T09:00:00"
+  },
+
+  "discharge_diagnosis": [
+    {
+      "code": "M54.500",
+      "name": "腰腿痛待查",
+      "time": "2025-12-10T09:00:00",
+      "type": "入院诊断"
+    },
+    {
+      "code": "M51.200",
+      "name": "腰椎间盘突出症",
+      "time": "2025-12-11T14:30:00",
+      "type": "补充诊断"
+    },
+    {
+      "code": "M81.000",
+      "name": "骨质疏松症",
+      "time": "2025-12-12T10:00:00",
+      "type": "补充诊断"
+    },
+    {
+      "code": "M51.200",
+      "name": "腰椎间盘突出症",
+      "time": "2025-12-18T11:00:00",
+      "type": "出院诊断"
+    },
+    {
+      "code": "M81.000",
+      "name": "骨质疏松症",
+      "time": "2025-12-18T11:00:00",
+      "type": "出院诊断"
+    }
+  ],
+
+  "vital_signs": [
+    {
+      "time": "2025-12-10T09:00:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 134,
+      "blood_pressure_diastolic": 84,
+      "heart_rate": 74,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-13T09:00:00",
+      "temperature": 36.5,
+      "blood_pressure_systolic": 130,
+      "blood_pressure_diastolic": 80,
+      "heart_rate": 72,
+      "respiration": 16
+    },
+    {
+      "time": "2025-12-18T10:30:00",
+      "temperature": 36.6,
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 78,
+      "heart_rate": 70,
+      "respiration": 16
+    }
+  ],
+
+  "charge_items": [
+    {
+      "charge_id": "CHG20250004-001",
+      "item_code": "120100001",
+      "item_name": "住院诊查费",
+      "category": "诊疗",
+      "date": "2025-12-10",
+      "dept": "骨科",
+      "cost": 25.00,
+      "units": 8
+    },
+    {
+      "charge_id": "CHG20250004-002",
+      "item_code": "120100002",
+      "item_name": "一级护理",
+      "category": "护理",
+      "date": "2025-12-10",
+      "dept": "骨科",
+      "cost": 30.00,
+      "units": 8
+    },
+    {
+      "charge_id": "CHG20250004-003",
+      "item_code": "412000003",
+      "item_name": "腰椎CT平扫",
+      "category": "检查",
+      "date": "2025-12-10",
+      "dept": "影像科",
+      "cost": 480.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250004-004",
+      "item_code": "412000004",
+      "item_name": "腰椎MRI平扫",
+      "category": "检查",
+      "date": "2025-12-11",
+      "dept": "影像科",
+      "cost": 1100.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250004-005",
+      "item_code": "306000001",
+      "item_name": "卧床休息",
+      "category": "治疗",
+      "date": "2025-12-10",
+      "dept": "骨科",
+      "cost": 0.00,
+      "units": 1
+    },
+    {
+      "charge_id": "CHG20250004-006",
+      "item_code": "205000009",
+      "item_name": "甲钴胺片",
+      "category": "药品",
+      "date": "2025-12-10",
+      "dept": "骨科",
+      "cost": 22.80,
+      "units": 8
+    },
+    {
+      "charge_id": "CHG20250004-007",
+      "item_code": "205000015",
+      "item_name": "塞来昔布胶囊",
+      "category": "药品",
+      "date": "2025-12-10",
+      "dept": "骨科",
+      "cost": 35.60,
+      "units": 8
+    },
+    {
+      "charge_id": "CHG20250004-008",
+      "item_code": "205000028",
+      "item_name": "骨化三醇软胶囊",
+      "category": "药品",
+      "date": "2025-12-12",
+      "dept": "骨科",
+      "cost": 48.20,
+      "units": 8
+    },
+    {
+      "charge_id": "CHG20250004-009",
+      "item_code": "503000001",
+      "item_name": "康复训练",
+      "category": "治疗",
+      "date": "2025-12-14",
+      "dept": "康复科",
+      "cost": 120.00,
+      "units": 4
+    },
+    {
+      "charge_id": "CHG20250004-010",
+      "item_code": "120300001",
+      "item_name": "出院结算",
+      "category": "结算",
+      "date": "2025-12-18",
+      "dept": "医保办",
+      "cost": 0.00,
+      "units": 1
+    }
+  ],
+  "total_cost": 1884.00,
+
+  "procedures": [
+    {
+      "proc_id": "PROC20250004-001",
+      "code": "84.5100",
+      "name": "牵引治疗",
+      "time": "2025-12-12T10:00:00",
+      "dept": "康复科",
+      "type": "操作"
+    }
+  ],
+
+  "settlement_record": {
+    "settlement_id": "SETT20250004",
+    "settlement_time": "2025-12-18T11:30:00",
+    "drg_group": "MB21A",
+    "drg_name": "脊柱手术伴中度合并症",
+    "diagnoses": [
+      {
+        "code": "M51.200",
+        "name": "腰椎间盘突出症",
+        "type": "主要诊断"
+      },
+      {
+        "code": "M81.000",
+        "name": "骨质疏松症",
+        "type": "其他诊断"
+      }
+    ],
+    "procedures": [
+      {
+        "code": "84.5100",
+        "name": "牵引治疗",
+        "type": "其他操作"
+      }
+    ],
+    "cost_breakdown": {
+      "total_cost": 1884.00,
+      "self_pay": 395.64,
+      "insurance_pay": 1488.36,
+      "remark": "符合医保报销政策，无异常"
+    }
+  },
+
+  "medical_records": {
+    "chief_complaint": "腰痛伴右下肢放射痛10天",
+    "history_of_present_illness": "患者10天前出现腰痛，伴右下肢放射痛，咳嗽时加重。",
+    "history_of_past_illness": "骨质疏松症病史2年。",
+    "physical_examination": "L4-L5压痛伴放射痛，直腿抬高试验阳性。",
+    "course_of_injury": "入院后完善检查，诊断为腰椎间盘突出症，予牵引、药物治疗。",
+    "discharge_instructions": "避免久坐久站，继续康复训练，3个月后复查。"
+  }
+}
